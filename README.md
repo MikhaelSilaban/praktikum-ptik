@@ -1,24 +1,12 @@
-\# Praktikum PTIK
-
-
+# Praktikum PTIK
 
 Nama: Mikhael Silaban
-
 NIM: 2605112156
-
 Kelas: CE-1F
 
-
-
-\## Deskripsi
-
+## Deskripsi
 Repository latihan Git dan GitHub untuk mata kuliah PTIK.
 
-
-
-\## Riwayat Praktikum
-
-\-Pertemuan ini : belajar dasar Git
-
-\-Target : memahami add, commit, log, dan push
-
+## Riwayat Praktikum
+- Pertemuan ini: belajar dasar Git
+- Target: memahami add, commit, log, dan push
